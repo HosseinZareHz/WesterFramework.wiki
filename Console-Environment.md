@@ -1,4 +1,4 @@
-* [Environment](environment)
+* [Environment](#environment)
 
 ## Environment
 Open a Command Prompt such as "Windows CMD" or "Mac Terminal", Then run the following command to access the environment:
