@@ -1,4 +1,5 @@
 * [Prologue](#prologue)
+* [Variables](#variables)
 * [Constants](#constants)
 
 ## Prologue
