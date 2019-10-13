@@ -1,11 +1,39 @@
-## What is Wester Framework?
-Wester is a free and open source PHP MVC Framework which is based on Laravel Architecture as a starting point, To help users who are limited to shared hosting.
+## Server Requirements
+These are some technical requirements to run the application, Make sure you have them all enabled:
+* PHP 7.2 or newer
+* OpenSSL
+* PDO
+* JSON
+* Mbstring
+* Ctype
 
-## Installation
-Wester can be installed via Composer the most popular tool.
+## Installation Instructions
 ### Composer
+Install Wester in your directory via Composer.
+
 ```bash
 composer create-project wester/wester
 ```
+Open the `Web.php` file which is placed in `./app/Config/` with any editor that supports php syntaxes.
 
-Currently our documentation is available on **[https://framework.wester.ir/docs/1.0](https://framework.wester.ir/docs/1.0)**
+### Specify the path
+Here we've got a piece of code like this, where specifying the path to the framework is required.
+
+```php
+// Path to the framework
+$config['path'] = '';
+```
+
+### Application Key
+In the same `./app/Config/Web.php` file, Scroll down and find this part.
+
+```php
+// Application Key
+$config['key'] = '';
+```
+> Your application key must be 16 characters long.
+
+
+### First meeting
+We assume that your enviroment address is `http://localhost/`
+By hitting the address you should see a Welcome page, Otherwise something is going wrong with your application!
