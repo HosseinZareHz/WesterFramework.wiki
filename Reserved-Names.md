@@ -1,5 +1,5 @@
 * [Prologue](#prologue)
-[Constants](#constants)
+* [Constants](#constants)
 
 ## Prologue
 Reserved names are some reserved variables or other data types that users must not use them.
