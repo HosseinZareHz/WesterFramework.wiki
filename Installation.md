@@ -1,3 +1,6 @@
+* [Server Requirements](#server-requirements)
+* [Installation Instructions](#installation-instructions)
+
 ## Server Requirements
 These are some technical requirements to run the application, Make sure you have them all enabled:
 * PHP 7.2 or newer
