@@ -36,4 +36,4 @@ $config['key'] = '';
 
 ### First meeting
 We assume that your enviroment address is `http://localhost/`
-By hitting the address you should see a Welcome page, Otherwise something is going wrong with your application!
+By hitting the address you should see a _Welcome page_, Otherwise something is going wrong with your application!
